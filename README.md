@@ -117,13 +117,17 @@ SOP 层知识分为两类：
 - 上传后知识库文档状态为 `可用`
 - 已将工作流中的 LLM 节点从“年报 RAG 助手”切换为“物流 SOP 助手”提示词方向
 
-建议在 GitHub 仓库中补充两类截图作为运行佐证：
+运行截图：
 
 1. 知识库文档列表截图
    - 证明 `dify-logistics-sop-knowledge-pack-cn.md` 已成功入库并可用
 
+![Dify 知识库上传成功截图](./assets/dify-kb-upload-success.png)
+
 2. 工作流节点截图
    - 证明 LLM 节点的 SYSTEM 提示词已切换至 SOP 助手版本
+
+![Dify 工作流 SOP 节点截图](./assets/dify-workflow-sop-node.png)
 
 ## 8. 当前边界
 
